@@ -1,5 +1,7 @@
 # CPANPLUS::Dist::Debora
 
+[![Workflow Status](https://github.com/voegelas/CPANPLUS-Dist-Debora/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/CPANPLUS-Dist-Debora/actions)
+
 A [CPANPLUS](https://metacpan.org/dist/CPANPLUS) plugin that creates Debian or RPM packages from Perl modules.
 
 - [Documentation](https://metacpan.org/pod/CPANPLUS::Dist::Debora)
