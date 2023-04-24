@@ -1,6 +1,7 @@
 # CPANPLUS::Dist::Debora
 
 [![Workflow Status](https://github.com/voegelas/CPANPLUS-Dist-Debora/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/CPANPLUS-Dist-Debora/actions)
+[![Coverage Status](https://coveralls.io/repos/github/voegelas/CPANPLUS-Dist-Debora/badge.svg?branch=main)](https://coveralls.io/github/voegelas/CPANPLUS-Dist-Debora?branch=main)
 
 A [CPANPLUS](https://metacpan.org/dist/CPANPLUS) plugin that creates Debian or RPM packages from Perl modules.
 
